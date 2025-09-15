@@ -1,0 +1,64 @@
+/* Background */
+.home-header {
+  display: flex;
+  justify-content: space-between; /* pushes profile to left, logout to right */
+  align-items: center;            /* vertically centers button */
+  height: 60px;                   /* fixed height for navbar */
+  padding: 0 20px;                /* spacing inside */
+  background: linear-gradient(135deg, #c3ec52, #0ba29d);
+  backdrop-filter: blur(6px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;         /* ensures padding doesn’t overflow */
+  z-index: 1000;                  /* keeps it above content */
+}
+
+/* Logout button */
+.logout-btn {
+  background: #4dc7ff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 14px;
+  margin-right: 10px;             /* 👈 ensures it doesn’t touch edge */
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.logout-btn:hover {
+  background: #e63946;
+}
+
+/* Profile link */
+.profile-link {
+  color: #333;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.profile-link:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+/* Main content */
+.home-content {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.home-content h1 {
+  font-size: 35px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.home-content p {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
